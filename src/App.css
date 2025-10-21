@@ -1,38 +1,36 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f0f2f5; /* Light gray background */
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
 .App {
+  max-width: 1400px; /* Increased max-width for 2-column layout */
+  margin: 0 auto;
+}
+
+.App h1 {
+  color: #2c3e50;
   text-align: center;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* This is the wrapper for the two columns */
+.main-layout {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex-direction: row;
+  gap: 30px; /* This creates the space between the form and the list */
+  align-items: flex-start; /* Aligns them to the top */
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* On screens 900px or less (like tablets and phones) */
+@media (max-width: 900px) {
+  .main-layout {
+    flex-direction: column; /* Stack them vertically */
+    gap: 40px; /* Add vertical space when stacked */
   }
 }
